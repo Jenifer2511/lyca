@@ -34,3 +34,4 @@
 .product-line,.product-category h2{overflow-wrap:anywhere}
 .content-status{padding-block:16px}
 .content-status button{color:inherit;text-decoration:underline;background:none;border:0;cursor:pointer}
+.film-card,.collection-panel,.statement-photo,.about-story__image,.page-hero__visual,.product-category__hero,.atelier-photograph{border-color:transparent}
