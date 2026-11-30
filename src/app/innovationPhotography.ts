@@ -17,7 +17,7 @@ export const innovationPhotography: Record<InnovationPhotoKey, InnovationPhoto> 
     height: 683,
   },
   testing: {
-    src: "/images/innovation/food-testing.jpg",
+    src: "/images/innovation/food-testing.jpeg",
     alt: "Gloved hands preparing a food testing sample in a petri dish",
     width: 590,
     height: 885,
