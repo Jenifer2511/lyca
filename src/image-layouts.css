@@ -35,3 +35,4 @@
 .content-status{padding-block:16px}
 .content-status button{color:inherit;text-decoration:underline;background:none;border:0;cursor:pointer}
 .film-card,.journey-card,.collection-panel,.statement-photo,.about-story__image,.page-hero__visual,.product-category__hero,.atelier-photograph{border-color:transparent}
+.journey-card{border:0;box-shadow:0 28px 60px #2e0e4b40}
