@@ -15,7 +15,7 @@ body{background:var(--bg)}
 .collection-image img,.collection-panel:hover img{filter:none}
 .collection-image:after{background:linear-gradient(180deg,#2412450f,transparent 38%,#130d29e8)}
 .collection-caption p{color:var(--image-gold)}
-.page-hero__visual{border-radius:200px 200px 8px 8px;border:1px solid #d4bc8770;padding:7px;background:#160d2c}
+.page-hero__visual{border-radius:24px;border:1px solid #d4bc8770;padding:7px;background:#160d2c}
 .page-hero__visual img{border-radius:inherit}
 .page-hero__visual-dot{background:var(--image-gold)}
 .page-hero__visual:after{border-radius:inherit;background:linear-gradient(135deg,#3c1d651f,transparent 60%);mix-blend-mode:normal}
