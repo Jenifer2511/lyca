@@ -28,7 +28,7 @@ export function HomePage() {
   const live = useCatalogue().data?.categories
   const featured = [
     { seed:categories[2], image:images.homeCoffee, alt:"Coffee and cocoa ingredients" },
-    { seed:categories[3], image:"/images/home-dairy.webp", alt:"Milk, butter, cheese and cottage cheese", title:"Dairy Products", id:"dairy-ingredients" },
+    { seed:categories[3], image:"/images/home-dairy.jpeg", alt:"Milk, butter, cheese and cottage cheese", title:"Dairy Products", id:"dairy-ingredients" },
     { seed:categories[0], image:images.homeFruit, alt:"Raspberries on a dark background" },
   ].map(({seed,image,alt,title,id}) => {
     const family = live?.find(c=>c.id===seed.id)
