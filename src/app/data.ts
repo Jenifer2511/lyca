@@ -15,7 +15,7 @@ export type Category = {
 const images = {
   fruit: "/images/fruit.webp",
   companyStory: "/images/selected/dried-fruit.jpg",
-  companyHero: "https://i.pinimg.com/736x/88/39/17/8839172c0a7eb0bd6649fbb4650e6383.jpg",
+  companyHero: "https://i.pinimg.com/originals/bf/1b/39/bf1b397f644194f35b7343854a5464fc.jpg",
   applicationsHero: "/images/editorial/applications-hero.jpg",
   applicationBakery: "/images/editorial/application-bakery.jpg",
   homeCoffee: "https://i.pinimg.com/originals/21/e4/41/21e441d6af58f64c8d082ffc69fbd3b0.jpg",
