@@ -35,6 +35,7 @@ body{background:var(--bg)}
 .atelier-intro h2 em{display:block;font-size:1.2em;color:#f5e8cc}
 .atelier-intro>p:last-child{color:var(--muted);font-size:14px;max-width:300px;margin:0;line-height:1.9}
 .atelier-layout{display:grid;grid-template-columns:.85fr 1.15fr;gap:75px;align-items:center}
+.atelier-exhibit{overflow:hidden;border:1px solid #d4bc8766;border-radius:22px;background:#100c1b}
 .atelier-menu{display:flex;flex-direction:column;border-top:1px solid var(--line)}
 .atelier-menu button{appearance:none;display:flex;align-items:center;gap:20px;border:0;border-bottom:1px solid var(--line);background:transparent;color:#d2cbe4;text-align:left;font:500 clamp(13px,1.3vw,19px)/1.4 Manrope,Arial,sans-serif;padding:23px 12px;min-height:70px;cursor:pointer;transition:color .25s,background .25s}
 .atelier-menu button svg{margin-left:auto;flex:none;opacity:.3;transition:opacity .25s,transform .25s}
@@ -42,7 +43,7 @@ body{background:var(--bg)}
 .atelier-menu button[aria-selected=true] svg{opacity:1;color:var(--lime);transform:translate(2px,-2px)}
 .atelier-menu button:hover{color:white;background:#ffffff08}
 .atelier-menu button:focus-visible,.atelier-exhibit:focus-visible{outline:2px solid var(--lime);outline-offset:5px}
-.atelier-photograph{position:relative;height:460px;overflow:hidden;border:1px solid #d4bc8766;background:#100c1b;border-radius:220px 220px 6px 6px;animation:atelier-in .45s ease both}
+.atelier-photograph{position:relative;height:460px;overflow:hidden;background:#100c1b;animation:atelier-in .45s ease both}
 .atelier-photograph img{width:100%;height:100%;object-fit:cover;object-position:50% 42%}
 .atelier-photograph:after{content:'';position:absolute;inset:0;background:linear-gradient(160deg,#35184c12,transparent 50%,#150c2a99);pointer-events:none}
 .atelier-caption{display:flex;align-items:center;gap:25px;min-height:120px;padding-block:22px;border-bottom:1px solid #d4bc8745}
