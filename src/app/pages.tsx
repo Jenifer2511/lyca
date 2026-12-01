@@ -49,7 +49,10 @@ export function HomePage() {
       </div>
       <div className="cinema-collections">{featured.map((category, index) =>
         <Link className={`collection-panel collection-panel--${index} reveal reveal--iris`} style={{ ["--d" as string]: index }} to={`/products#${category.id}`} key={category.id}>
-          <div className="collection-image"><IngredientPhoto src={category.image} alt={category.imageAlt} loading="lazy" /></div>
+          <div className="collection-image" style={category.id === "dairy-ingredients" ? { backgroundColor: "#dce2e2" } : undefined}>
+            <IngredientPhoto src={category.image} alt={category.imageAlt} loading="lazy"
+              style={category.id === "dairy-ingredients" ? { objectFit: "contain", objectPosition: "center", transform: "none" } : undefined} />
+          </div>
           <div className="collection-caption"><div><h3>{category.title}</h3></div><span className="circle-arrow"><ArrowUpRight size={25} /></span></div>
         </Link>)}
       </div>
