@@ -75,7 +75,7 @@ export function InnovationPage() {
     </section>
 
     <section id="innovation-approach" className="innovation-approach innovation-container innovation-two-column" aria-label="Our approach">
-      <img className="innovation-approach-image" src="https://i.pinimg.com/736x/e0/c8/9a/e0c89a9f11e1e25b3a5d392a74dabf9b.jpg" alt="Food scientist examining a tomato sample under a microscope" width={736} height={920} loading="lazy" decoding="async" />
+      <figure className="innovation-photo innovation-approach-photo"><img src="https://i.pinimg.com/736x/e0/c8/9a/e0c89a9f11e1e25b3a5d392a74dabf9b.jpg" alt="Food scientist examining a tomato sample under a microscope" width={736} height={920} loading="lazy" decoding="async" /></figure>
       <div className="innovation-approach-list">{approaches.map((approach, index) =>
         <details key={approach.title} name="innovation-approach" open={index === 0}>
           <summary><h3>{approach.title}</h3><Plus size={20} aria-hidden="true" /></summary>
