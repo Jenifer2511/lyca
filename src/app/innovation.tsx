@@ -87,17 +87,6 @@ export function InnovationPage() {
       )}</div>
     </section>
 
-    <section className="innovation-research" aria-labelledby="innovation-research-title">
-      <div className="innovation-container innovation-research-layout">
-        <h2 id="innovation-research-title">Innovation in action.</h2>
-        <div>
-          <p className="innovation-research-statement">Better possibilities begin with better understanding.</p>
-          <p>Quality, ingredient knowledge and product development inform the possibilities we explore.</p>
-          <ButtonLink to="/enquiry">Explore your requirements</ButtonLink>
-        </div>
-      </div>
-    </section>
-
     <section className="innovation-next innovation-container" aria-labelledby="innovation-next-title">
       <ResearchPhoto name="testing" className="innovation-testing-photo" />
       <div className="innovation-next-copy">
