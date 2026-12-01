@@ -58,17 +58,10 @@ export function Letterbox(){
 export function InwardHero() {
  const ref=useRef<HTMLElement>(null)
  const [active,setActive]=useState(0)
+ const [loadedPhotos,setLoadedPhotos]=useState(()=>new Set([0,1]))
+ const loadedPhotosRef=useRef(loadedPhotos)
  const activeRef=useRef(0)
  const reduce=useReducedMotion()
- useEffect(()=>{
-  const queue=Array.from(ref.current?.querySelectorAll<HTMLImageElement>('.journey-card>img')||[])
-  let cancelled=false,idle=0
-  let timer:ReturnType<typeof setTimeout>|undefined
-  const warm=()=>{const photo=queue.shift();if(cancelled||!photo)return;photo.loading='eager';void photo.decode().catch(()=>{}).finally(()=>{if(!cancelled)schedule()})}
-  const schedule=()=>{if('requestIdleCallback' in window)idle=window.requestIdleCallback(warm,{timeout:1500});else timer=globalThis.setTimeout(warm,100)}
-  schedule()
-  return()=>{cancelled=true;if(idle)window.cancelIdleCallback(idle);clearTimeout(timer)}
- },[])
  useLayoutEffect(()=>{
   const root=ref.current;if(!root||reduce)return
   const cards=Array.from(root.querySelectorAll<HTMLElement>('.journey-card'))
@@ -86,6 +79,13 @@ export function InwardHero() {
    })
    copies.forEach((copy,i)=>{const selected=i===Math.round(frame);copy.style.opacity=selected?'1':'0';copy.style.visibility=selected?'visible':'hidden'})
    const index=Math.round(frame)
+   const photosToLoad=[index,index+1].filter(photo=>photo<landingStories.length&&!loadedPhotosRef.current.has(photo))
+   if(photosToLoad.length){
+    const nextLoaded=new Set(loadedPhotosRef.current)
+    photosToLoad.forEach(photo=>nextLoaded.add(photo))
+    loadedPhotosRef.current=nextLoaded
+    setLoadedPhotos(nextLoaded)
+   }
    if(activeRef.current!==index){activeRef.current=index;setActive(index)}
   }
   const ctx=gsap.context(()=>{
@@ -99,7 +99,7 @@ export function InwardHero() {
    <div className="journey-kicker"><span>GLOBAL INGREDIENTS. INDIVIDUAL POSSIBILITIES.</span></div>
    <div className="journey-heading"><h1>Great taste<br/>starts <em>within.</em></h1><p>From nature’s richness<br/>to your signature taste.</p></div>
    <div className="journey-gallery">{landingStories.map((story,i)=><article className="journey-card" key={story.tag} aria-hidden={!reduce&&active!==i} inert={!reduce&&active!==i}>
-    <IngredientPhoto src={story.image} alt={story.alt} loading={i<2?'eager':'lazy'} fetchPriority={i===0?'high':'low'} sizes="(max-width: 700px) 86vw, 40vw" />
+    {(reduce||loadedPhotos.has(i))&&<IngredientPhoto src={story.image} alt={story.alt} loading={i===0?'eager':'lazy'} fetchPriority={i===0?'high':'low'} sizes="(max-width: 700px) 86vw, 40vw" />}
     <span className="journey-image-shade"/>
     {reduce&&<div className="journey-caption"><Link className="liquid-control" to={story.to} aria-label={`Explore ${story.name}`}><ArrowUpRight size={22}/></Link></div>}
    </article>)}{!reduce&&<div className="journey-caption journey-caption--fixed"><Link className="liquid-control" to={landingStories[active].to} aria-label={`Explore ${landingStories[active].name}`}><ArrowUpRight size={22}/></Link></div>}</div>
