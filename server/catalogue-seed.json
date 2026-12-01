@@ -229,7 +229,7 @@
     "title": "Food Colours",
     "shortTitle": "Food Colours",
     "description": "A varied palette of plant-derived colour ingredients for food and beverage product development.",
-    "image": "/images/landing/powders.webp",
+    "image": "https://cdn.builder.io/api/v1/image/assets%2F884d5fc485c54ebe866f566d5dc6bc5a%2F84e4af15e4944ce1be0e972448276dd9?format=webp&width=800&height=1200",
     "imageAlt": "Purple, green and yellow food colour powders arranged in bowls",
     "imageCaption": "FOOD COLOURS / A PALETTE OF POSSIBILITIES",
     "groups": [
