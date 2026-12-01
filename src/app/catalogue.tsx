@@ -27,11 +27,8 @@ export const empty: Catalogue = {
   products: [],
   developments: [],
 }
-export async function fetchCatalogue(signal?: AbortSignal): Promise<Catalogue> {
-  const res = await fetch('/api/cms?action=catalogue', {
-    signal,
-    cache: 'no-store',
-  })
+export async function fetchCatalogue(): Promise<Catalogue> {
+  const res = await fetch('/api/cms?action=catalogue', { cache: 'no-store' })
   if (!res.ok) throw new Error('Could not load the catalogue.')
   return res.json()
 }
@@ -47,19 +44,19 @@ export function CatalogueProvider({ children }: { children: ReactNode }) {
   const [revision, setRevision] = useState(0)
   const refresh = useCallback(() => setRevision((n) => n + 1), [])
   useEffect(() => {
-    const controller = new AbortController()
-    fetchCatalogue(controller.signal)
+    let active = true
+    fetchCatalogue()
       .then((value) => {
-        if (!controller.signal.aborted) {
+        if (active) {
           setData(value)
           setFailed(false)
         }
       })
       .catch((error: unknown) => {
-        if (controller.signal.aborted || (error instanceof DOMException && error.name === 'AbortError')) return
+        if (!active || (error instanceof DOMException && error.name === 'AbortError')) return
         setFailed(true)
       })
-    return () => controller.abort()
+    return () => { active = false }
   }, [revision])
   useEffect(() => {
     const refreshVisible = () => { if (document.visibilityState === 'visible') refresh() }

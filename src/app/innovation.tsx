@@ -74,41 +74,14 @@ export function InnovationPage() {
       </div>
     </section>
 
-    <section id="innovation-approach" className="innovation-approach innovation-container innovation-two-column" aria-labelledby="innovation-approach-title">
-      <div className="innovation-section-intro">
-        <h2 id="innovation-approach-title">Our approach.</h2>
-        <p>Practical thinking.<br />Better possibilities.</p>
-      </div>
+    <section id="innovation-approach" className="innovation-approach innovation-container innovation-two-column" aria-label="Our approach">
+      <figure className="innovation-photo innovation-approach-photo"><img src="https://i.pinimg.com/736x/e0/c8/9a/e0c89a9f11e1e25b3a5d392a74dabf9b.jpg" alt="Food scientist examining a tomato sample under a microscope" width={736} height={920} loading="lazy" decoding="async" /></figure>
       <div className="innovation-approach-list">{approaches.map((approach, index) =>
         <details key={approach.title} name="innovation-approach" open={index === 0}>
           <summary><h3>{approach.title}</h3><Plus size={20} aria-hidden="true" /></summary>
           <p>{approach.copy}</p>
         </details>
       )}</div>
-    </section>
-
-    <section className="innovation-research" aria-labelledby="innovation-research-title">
-      <div className="innovation-container innovation-research-layout">
-        <h2 id="innovation-research-title">Innovation in action.</h2>
-        <div>
-          <p className="innovation-research-statement">Better possibilities begin with better understanding.</p>
-          <p>Quality, ingredient knowledge and product development inform the possibilities we explore.</p>
-          <ButtonLink to="/enquiry">Explore your requirements</ButtonLink>
-        </div>
-      </div>
-    </section>
-
-    <section className="innovation-next innovation-container" aria-labelledby="innovation-next-title">
-      <ResearchPhoto name="testing" className="innovation-testing-photo" />
-      <div className="innovation-next-copy">
-        <h2 id="innovation-next-title">What’s next?</h2>
-        <p className="innovation-next-intro">A fresh look at what food can become.</p>
-        <div className="innovation-next-topics">
-          <article><h3>Evolving ingredients</h3><p>Emerging food ingredients and changing consumer preferences invite us to look beyond the familiar.</p></article>
-          <article><h3>New applications</h3><p>Different formats, textures and uses can open up new product possibilities for our customers.</p></article>
-          <article><h3>Smarter ways of working</h3><p>Technology, better sourcing practices and meaningful partnerships can help make ingredient supply more efficient and responsive.</p></article>
-        </div>
-      </div>
     </section>
 
     <section className="innovation-vision innovation-container innovation-two-column" aria-labelledby="innovation-vision-title">
@@ -119,14 +92,5 @@ export function InnovationPage() {
       </div>
     </section>
 
-    <section className="innovation-contact" aria-labelledby="innovation-contact-title">
-      <div className="innovation-container innovation-contact-inner">
-        <div>
-          <h2 id="innovation-contact-title">Let’s innovate together.</h2>
-          <p>For food manufacturers, distributors and business partners. Share your requirements and explore the next possibility with LYCA.</p>
-        </div>
-        <ButtonLink to="/enquiry">Talk to our team</ButtonLink>
-      </div>
-    </section>
   </div>
 }

@@ -1,5 +1,4 @@
 import { useState } from "react"
-import { Link } from "react-router"
 import { ArrowUpRight } from "lucide-react"
 import { images } from "./data"
 import { IngredientPhoto } from "./ingredientPhoto"
@@ -12,7 +11,6 @@ const atelierStories: AtelierStory[] = [
   { name: "Beverage inspiration", tag: "BEVERAGES", image: "/images/editorial/atelier-beverage.jpg", alt: "An orange drink being finished with a fresh herb garnish", detail: "Fresh visual inspiration for your next beverage idea. Tell us the flavour, texture and application you have in mind.", to: "/applications" },
   { name: "Fruit ingredients", tag: "FRUIT", image: "https://i.pinimg.com/736x/76/e4/1d/76e41daef8b51acc0a9f8696b62a2499.jpg", alt: "A colorful assortment of tropical fruits with water splashing around them", detail: "Bright citrus notes. Explore fruit concentrates, purees and preparations for beverages and food applications.", to: "/products#juice-concentrates" },
   { name: "Dessert applications", tag: "DESSERTS", image: images.patisserie, alt: "A fruit tart topped with strawberries, blueberries and raspberries", detail: "Bring flavour, texture and colour together. Explore ingredient ideas for bakery, desserts and confectionery.", to: "/applications" },
-  { name: "Your next creation", tag: "YOUR NEXT CREATION", image: "https://cdn.builder.io/api/v1/image/assets%2F884d5fc485c54ebe866f566d5dc6bc5a%2F0fb99ca5131f4c2e9698027661697afa?format=webp&width=800&height=1200", alt: "Tomatoes, peppers, and other vegetables falling against a vibrant red background", detail: "From an early concept to a signature taste, the next conversation begins with your idea.", to: "/enquiry" },
 ]
 
 export function IngredientAtelier() {
@@ -32,7 +30,6 @@ export function IngredientAtelier() {
       }}><span>{category.name}</span><ArrowUpRight size={18} aria-hidden="true" /></button>)}</div>
       <div className="atelier-exhibit" id="atelier-panel" role="tabpanel" aria-labelledby={`atelier-tab-${active}`} tabIndex={0}>
         <div className="atelier-photograph" key={current.tag}><IngredientPhoto src={current.image} alt={current.alt} style={{ objectPosition: current.position || "center" }} loading="lazy" sizes="(max-width: 700px) 90vw, 55vw" /></div>
-        <div className="atelier-caption"><div><p>{current.tag}</p><span>{current.detail}</span></div><Link to={current.to} aria-label={`Explore ${current.name}`}><ArrowUpRight size={24} /></Link></div>
       </div>
     </div>
   </section>

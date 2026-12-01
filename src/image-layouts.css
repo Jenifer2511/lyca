@@ -16,7 +16,7 @@
  .category-banner__copy .button{margin-top:24px}
  .page-hero__visual--contained{height:auto}
 }
-.page-hero__visual--contained{height:auto;padding:0;border:0;border-radius:0;background:transparent;box-shadow:none;overflow:visible;animation:none}
+.page-hero__visual--contained{height:auto;aspect-ratio:auto;padding:7px;border:1px solid #000;border-radius:0;background:#000;box-shadow:none;overflow:visible;animation:none}
 .page-hero__visual--contained::after{display:none}
 .page-hero__visual--contained img{height:auto;width:100%;object-fit:contain;border-radius:0;transform:none;animation:none}
 .industry-card__image--contained{display:flex;align-items:center;justify-content:center;background:var(--plum-dark)}
