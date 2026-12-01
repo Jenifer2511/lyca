@@ -95,14 +95,5 @@ export function InnovationPage() {
       </div>
     </section>
 
-    <section className="innovation-contact" aria-labelledby="innovation-contact-title">
-      <div className="innovation-container innovation-contact-inner">
-        <div>
-          <h2 id="innovation-contact-title">Let’s innovate together.</h2>
-          <p>For food manufacturers, distributors and business partners. Share your requirements and explore the next possibility with LYCA.</p>
-        </div>
-        <ButtonLink to="/enquiry">Talk to our team</ButtonLink>
-      </div>
-    </section>
   </div>
 }
