@@ -19,7 +19,7 @@ const images = {
   applicationsHero: "/images/editorial/applications-hero.jpg",
   applicationBakery: "/images/editorial/application-bakery.jpg",
   homeCoffee: "https://i.pinimg.com/originals/21/e4/41/21e441d6af58f64c8d082ffc69fbd3b0.jpg",
-  homeCoconut: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmFhDUkcoGSpgZwEttWvLCzOeeOX30aeOu84ABQjxgQQ&s=10",
+  homeCoconut: "https://i.pinimg.com/originals/d3/12/7a/d3127a4c7ae25b0714db929cf31b40ad.jpg",
   homeFruit: "/images/berries.webp",
   homeConnection: "https://i.pinimg.com/736x/64/aa/f7/64aaf7de33a3795d4a82453b3a6bd0d0.jpg",
   homeApplications: "/images/editorial/home-applications.jpg",

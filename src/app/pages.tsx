@@ -28,7 +28,7 @@ export function HomePage() {
   const live = useCatalogue().data?.categories
   const featured = [
     { seed:categories[2], image:images.homeCoffee, alt:"Coffee and cocoa ingredients" },
-    { seed:categories[1], image:images.homeCoconut, alt:"Coconut products" },
+    { seed:categories[1], image:images.homeCoconut, alt:"Colorful fruit drinks garnished with citrus and herbs" },
     { seed:categories[0], image:images.homeFruit, alt:"Raspberries on a dark background" },
   ].map(({seed,image,alt}) => {
     const family = live?.find(c=>c.id===seed.id)
