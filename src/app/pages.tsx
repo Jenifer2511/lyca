@@ -28,12 +28,12 @@ export function HomePage() {
   const live = useCatalogue().data?.categories
   const featured = [
     { seed:categories[2], image:images.homeCoffee, alt:"Coffee and cocoa ingredients" },
-    { seed:categories[1], image:images.homeCoconut, alt:"Colorful fruit drinks garnished with citrus and herbs" },
+    { seed:categories[1], image:images.homeCoconut, alt:"Colorful fruit drinks garnished with citrus and herbs", title:"Juice & Fruit Ingredients", id:"juice-concentrates" },
     { seed:categories[0], image:images.homeFruit, alt:"Raspberries on a dark background" },
-  ].map(({seed,image,alt}) => {
+  ].map(({seed,image,alt,title,id}) => {
     const family = live?.find(c=>c.id===seed.id)
     const updatedCover = family?.image && family.image !== seed.image
-    return { id:seed.id, title:family?.label ?? seed.shortTitle,
+    return { id:id ?? seed.id, title:title ?? family?.label ?? seed.shortTitle,
       image:updatedCover ? family.image : image, imageAlt:updatedCover ? family.alt : alt }
   })
   return <>
