@@ -22,6 +22,7 @@
 .innovation-perspective{padding-block:80px;background:var(--plum-dark)}
 .innovation-prose p+p{margin-top:24px}
 .innovation-approach{padding-block:96px;scroll-margin-top:144px}
+.innovation-approach-image{display:block;width:100%;height:auto}
 .innovation-section-intro p{margin-top:24px}
 .innovation-approach-list{display:grid;gap:8px}
 .innovation-approach-list details{padding:24px 32px;background:#ffffff0a}

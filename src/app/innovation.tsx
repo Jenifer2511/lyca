@@ -74,11 +74,8 @@ export function InnovationPage() {
       </div>
     </section>
 
-    <section id="innovation-approach" className="innovation-approach innovation-container innovation-two-column" aria-labelledby="innovation-approach-title">
-      <div className="innovation-section-intro">
-        <h2 id="innovation-approach-title">Our approach.</h2>
-        <p>Practical thinking.<br />Better possibilities.</p>
-      </div>
+    <section id="innovation-approach" className="innovation-approach innovation-container innovation-two-column" aria-label="Our approach">
+      <img className="innovation-approach-image" src="https://i.pinimg.com/736x/e0/c8/9a/e0c89a9f11e1e25b3a5d392a74dabf9b.jpg" alt="Food scientist examining a tomato sample under a microscope" width={736} height={920} loading="lazy" decoding="async" />
       <div className="innovation-approach-list">{approaches.map((approach, index) =>
         <details key={approach.title} name="innovation-approach" open={index === 0}>
           <summary><h3>{approach.title}</h3><Plus size={20} aria-hidden="true" /></summary>
