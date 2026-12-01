@@ -18,7 +18,7 @@ const images = {
   companyHero: "https://i.pinimg.com/736x/88/39/17/8839172c0a7eb0bd6649fbb4650e6383.jpg",
   applicationsHero: "/images/editorial/applications-hero.jpg",
   applicationBakery: "/images/editorial/application-bakery.jpg",
-  homeCoffee: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTkV0ZAZm9ohC_h7_XaJat_aseHVf9Bt80W7yQNJI8pzqtXzaA2zt3TgJM&s=10",
+  homeCoffee: "https://i.pinimg.com/originals/21/e4/41/21e441d6af58f64c8d082ffc69fbd3b0.jpg",
   homeCoconut: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmFhDUkcoGSpgZwEttWvLCzOeeOX30aeOu84ABQjxgQQ&s=10",
   homeFruit: "/images/berries.webp",
   homeConnection: "https://i.pinimg.com/736x/64/aa/f7/64aaf7de33a3795d4a82453b3a6bd0d0.jpg",
