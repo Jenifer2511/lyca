@@ -87,19 +87,6 @@ export function InnovationPage() {
       )}</div>
     </section>
 
-    <section className="innovation-next innovation-container" aria-labelledby="innovation-next-title">
-      <ResearchPhoto name="testing" className="innovation-testing-photo" />
-      <div className="innovation-next-copy">
-        <h2 id="innovation-next-title">What’s next?</h2>
-        <p className="innovation-next-intro">A fresh look at what food can become.</p>
-        <div className="innovation-next-topics">
-          <article><h3>Evolving ingredients</h3><p>Emerging food ingredients and changing consumer preferences invite us to look beyond the familiar.</p></article>
-          <article><h3>New applications</h3><p>Different formats, textures and uses can open up new product possibilities for our customers.</p></article>
-          <article><h3>Smarter ways of working</h3><p>Technology, better sourcing practices and meaningful partnerships can help make ingredient supply more efficient and responsive.</p></article>
-        </div>
-      </div>
-    </section>
-
     <section className="innovation-vision innovation-container innovation-two-column" aria-labelledby="innovation-vision-title">
       <h2 id="innovation-vision-title">Nourishing tomorrow.</h2>
       <div className="innovation-prose">
