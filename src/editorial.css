@@ -46,18 +46,13 @@ body{background:var(--bg)}
 .atelier-photograph{position:relative;height:460px;overflow:hidden;background:#100c1b;animation:atelier-in .45s ease both}
 .atelier-photograph img{width:100%;height:100%;object-fit:cover;object-position:50% 42%}
 .atelier-photograph:after{content:'';position:absolute;inset:0;background:linear-gradient(160deg,#35184c12,transparent 50%,#150c2a99);pointer-events:none}
-.atelier-caption{display:flex;align-items:center;gap:25px;min-height:120px;padding-block:22px;border-bottom:1px solid #d4bc8745}
-.atelier-caption p{font-size:9px;letter-spacing:.12em;color:var(--image-gold);margin:0 0 10px;line-height:1.6}
-.atelier-caption span{font-size:12px;color:var(--muted);line-height:1.8;display:block;max-width:440px}
-.atelier-caption>a{flex:none;margin-left:auto;width:46px;height:46px;border:1px solid #d4bc8766;border-radius:50%;display:grid;place-items:center;color:var(--lime);transition:background .25s}
-.atelier-caption>a:hover{background:#d4ff4d22}
 @keyframes atelier-in{from{opacity:.4;transform:translateY(5px)}to{opacity:1;transform:none}}
 @media(max-width:1020px){.atelier-layout{gap:35px}.atelier-photograph{height:420px}.atelier-menu button{padding:19px 12px;gap:14px}.atelier-intro{gap:0 35px}}
 @media(max-width:700px){
  .film-card{border-radius:8px}.film-glass{border-radius:5px}.film-glass h2{font-size:30px}.film-heading h1 em{font-size:1.15em}
  .atelier{padding-block:25px 65px}.atelier-intro{display:block;margin-bottom:28px;padding-top:22px}.atelier-intro h2{font-size:40px}.atelier-intro>p:last-child{font-size:12px;margin-top:22px;max-width:300px}
  .atelier-layout{grid-template-columns:minmax(0,1fr);gap:26px}.atelier-menu{display:grid;grid-template-columns:1fr 1fr;gap:0 15px;border:0}.atelier-menu button{font-size:11px;gap:9px;padding:13px 8px;min-height:58px;border-top:1px solid var(--line);border-bottom:0}.atelier-menu button svg{width:14px}.atelier-index{font-size:8px}
- .atelier-photograph{height:380px;border-radius:180px 180px 6px 6px}.atelier-caption{min-height:110px;gap:15px}.atelier-caption p{font-size:8px}.atelier-caption span{font-size:11px}.atelier-caption>a{width:42px;height:42px}
+ .atelier-photograph{height:380px;border-radius:180px 180px 6px 6px}
  .product-category__hero>div{padding-top:70px}.product-category__hero:after{background:linear-gradient(90deg,#120b23e8,#170e2ab3 60%,#1a103375)}
  .page-hero__visual{padding:5px}
 }

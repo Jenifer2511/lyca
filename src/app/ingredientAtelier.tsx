@@ -1,5 +1,4 @@
 import { useState } from "react"
-import { Link } from "react-router"
 import { ArrowUpRight } from "lucide-react"
 import { images } from "./data"
 import { IngredientPhoto } from "./ingredientPhoto"
@@ -31,7 +30,6 @@ export function IngredientAtelier() {
       }}><span>{category.name}</span><ArrowUpRight size={18} aria-hidden="true" /></button>)}</div>
       <div className="atelier-exhibit" id="atelier-panel" role="tabpanel" aria-labelledby={`atelier-tab-${active}`} tabIndex={0}>
         <div className="atelier-photograph" key={current.tag}><IngredientPhoto src={current.image} alt={current.alt} style={{ objectPosition: current.position || "center" }} loading="lazy" sizes="(max-width: 700px) 90vw, 55vw" /></div>
-        <div className="atelier-caption"><div><p>{current.tag}</p><span>{current.detail}</span></div><Link to={current.to} aria-label={`Explore ${current.name}`}><ArrowUpRight size={24} /></Link></div>
       </div>
     </div>
   </section>
