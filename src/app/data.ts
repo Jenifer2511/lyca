@@ -64,7 +64,8 @@ export const offices = [
   {
     country: "India",
     flagCode: "in",
-    city: "Erode, Tamil Nadu, India",
+    city: "Tamil Nadu, India",
+    mapLocation: "Erode, Tamil Nadu, India",
     email: "sales2@lycafoods.com",
   },
   {
