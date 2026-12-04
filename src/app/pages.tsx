@@ -154,7 +154,6 @@ export function AboutPage() {
 }
 export function NetworkPage() {
   return <><PageHero title="Global reach. A local conversation." copy="With business contacts across our markets, LYCA connects ingredient enquiries to the teams closest to your market." image={images.globalNetwork} imageFit="contain" imageAlt="A connected globe above a city skyline, illustrating LYCA’s international network"/>
-    <section className="section network-intro"><SectionHeading title="Closer to where you do business." copy="Reach out directly to your regional contact below. Please confirm office visits in advance using the provided contact details."/><p className="section-copy">Serving customers across the Middle East, Africa, India and Sri Lanka.</p></section>
     <section className="section locations-section" id="locations"><div className="section-top"><SectionHeading title="Find your LYCA connection."/><ButtonLink to="/enquiry" variant="secondary">General enquiry</ButtonLink></div><div className="office-grid">{offices.map(office => <OfficeCard key={office.country} office={office}/>)}</div></section><section className="network-bottom wrap"><Globe2 size={34}/><div><h2>Not sure who to contact?</h2><p>Our central enquiry team can direct you to an appropriate regional contact.</p></div><Link to="/enquiry">Contact our team <ArrowUpRight size={19}/></Link></section><FinalCta title="Across markets. Around your ambition." copy="Tell us about your ingredient requirements and your target market. We'll help get the conversation started."/>
   </>
 }
