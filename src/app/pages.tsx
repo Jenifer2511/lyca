@@ -59,10 +59,6 @@ export function HomePage() {
       <div className="portfolio-bottom reveal"><span>A considered range of ingredients. Your next signature creation.</span><ButtonLink to="/products" variant="secondary">Discover the full portfolio</ButtonLink></div>
     </section>
 
-    <section className="manifesto wrap">
-      <Kinetic className="manifesto__line" text="Behind every memorable flavour," accent="an ingredient worth choosing." />
-    </section>
-
     <IngredientAtelier />
 
     <section className="brand-statement"><div className="wrap statement-grid">
