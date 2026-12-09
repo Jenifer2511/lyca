@@ -13,7 +13,7 @@ body::after{display:none}
 .film-photo,.film-photo__soft{will-change:auto}
 .route-surface{transform:none!important;clip-path:none!important;will-change:auto!important}
 /* Distant photo-heavy cards can skip layout/paint until approached. */
-.industry-card,.office-card{content-visibility:auto;contain-intrinsic-size:auto 520px}
+.industry-card{content-visibility:auto;contain-intrinsic-size:auto 520px}
 @media(max-width:700px){.film-card__flare{display:none}.film-card{box-shadow:0 16px 35px #0b071c66}.site-header,.site-header.is-scrolled{background:#171429f5}}
 
 html[data-fx-detail="balanced"] .film-card,html[data-fx-detail="balanced"] .film-stage{transform-style:flat;perspective:none}
